@@ -1,0 +1,10 @@
+[package]
+name = "rsmpeg-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "CLI for rsmpeg"
+
+[dependencies]
+clap.workspace = true

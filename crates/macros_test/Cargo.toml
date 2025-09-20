@@ -1,0 +1,10 @@
+[package]
+name = "rsmpeg-macros-test"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Testing library for Macros for rsmpeg"
+
+[dependencies]
+rsmpeg-macros.workspace = true

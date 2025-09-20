@@ -1,0 +1,24 @@
+[workspace]
+members = [
+    "crates/core",
+    "crates/cli",
+    "crates/muxers",
+    "crates/macros",
+    "crates/macros_test",
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+version = "0.1.0"
+description = "A tiny, extensible ffmpeg-like toy in Rust"
+license = "MIT OR Apache-2.0"
+authors = ["Your Name <you@example.com>"]
+repository = ""
+readme = "README.md"
+
+[workspace.dependencies]
+clap = { version = "4.5", features = ["derive"] }
+thiserror = "2.0"
+strum = { version = "0.27", features = ["derive"] }
+rsmpeg-macros = { path = "crates/macros" }

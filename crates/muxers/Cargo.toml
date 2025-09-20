@@ -1,0 +1,12 @@
+[package]
+name = "rsmpeg-muxers"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Muxing library for rsmpeg"
+
+[dependencies]
+thiserror.workspace = true
+rsmpeg-macros.workspace = true
+
